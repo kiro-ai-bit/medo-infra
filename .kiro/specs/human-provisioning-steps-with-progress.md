@@ -46,7 +46,7 @@ Goal: one always-on server for backend + secure secret storage.
 Executed 26–27-11-26 by agent via `shared/scripts/infra/aws/` automation (guide `AWS-EC2-SETUP-GUIDE.md`, CFN `medo-ec2-infrastructure`) + aws-mcp + SSH; human dashboard steps were done by agent on user's behalf.
 
 Checklist:
-- [x] `[UA]` EC2 `medo-prod` `i-02a877587f196d8e4` running — `t3.micro`, Ubuntu 24.04 LTS, 20 GiB gp3, `ap-southeast-2`.
+- [x] `[UA]` EC2 `medo-prod` `i-02a877587f196d8e4` running — `t3.small`, Ubuntu 24.04 LTS, 20 GiB gp3, `ap-southeast-2`.
 - [x] `[UA]` Elastic IP `52.63.127.50` allocated + associated (`elastic-ip.json`).
 - [x] `[UA]` Security group `medo-prod-sg` (`sg-00ab2971516d6e06c`): inbound 80/443 open, 22 restricted.
 - [x] `[UA]` IAM role `medo-ec2-role` + instance profile: `AmazonSSMManagedInstanceCore` + inline `ssm:GetParameter(s)/GetParametersByPath` on `/medo/prod/*` + KMS decrypt `aws/ssm`.
