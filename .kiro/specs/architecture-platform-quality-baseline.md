@@ -9,7 +9,7 @@ Expected load ceilings (sanity-check numbers, not capacity planning):
 - Concurrent users: **< 50**
 - Dose events/day (reminders + outcomes): **< 5,000**
 - Medicine catalog entries: **< 10,000**
-- Deployment: single instance per service on one EC2 `t3.micro` — sizing assumes this envelope.
+- Deployment: single instance per service on one EC2 `t3.small` — sizing assumes this envelope.
 
 ## Latency targets
 
